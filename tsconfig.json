@@ -1,0 +1,21 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "jsx": "react-jsx",              // 👈 add this line
+    "allowJs": true,                 // 👈 lets you use .js alongside .tsx
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "paths": {
+      "@/*": ["./*"]
+    }
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    "**/*.js",                       // 👈 include JS too
+    ".expo/types/**/*.ts",
+    "expo-env.d.ts"
+  ]
+}

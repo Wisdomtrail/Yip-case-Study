@@ -1,0 +1,119 @@
+YipOnline Case Study Walkthrough – React Native Mobile App
+1. Project Overview
+
+This mobile app allows users to:
+
+Upload up to 5 products.
+
+Input product name, price, description, and upload a photo.
+
+Receive notifications when the product limit is reached.
+
+View products on a Home screen, organized into New Arrivals and Trending Now sections.
+
+The app is built with React Native, uses Redux Toolkit for local state management, and Expo Notifications for local alerts. It supports dark mode, smooth animations, and a clean UI for an improved user experience.
+
+2. Tech Stack
+Layer	Technology
+Framework	React Native (Expo)
+State Management	Redux Toolkit
+Navigation	Expo Router
+Animations	React Native Animated API
+Image Picker	Expo Image Picker
+Notifications	Expo Notifications
+Styling	React Native StyleSheet
+3. Key Features
+
+Adding Products
+
+Users can input product name, price, description, and select an image.
+
+Maximum of 5 products allowed.
+
+Shows a loading indicator when saving.
+
+Notifications
+
+Alerts users when they attempt to exceed the product limit.
+
+Home Screen
+
+Displays animated banners with rotating messages.
+
+Lists products under New Arrivals and Trending Now sections.
+
+Supports horizontal scrolling with spacing between product cards.
+
+Dark Mode
+
+Toggle available on screens with dynamic colors for text, backgrounds, and buttons.
+
+Animations
+
+Smooth fade-in for banners and product cards.
+
+Floating Action Button (FAB) scales on press.
+
+State Management
+
+Redux Toolkit ensures consistent product data across screens.
+
+4. UX Considerations
+
+Horizontal scrolling for product lists with proper spacing.
+
+Smooth animations for a pleasant and responsive experience.
+
+Loading indicators provide visual feedback during product addition.
+
+Dark mode support enhances accessibility and visual comfort.
+
+5. Project Approach
+
+Planning & Layout
+
+Designed screens for Home and Add Product.
+
+Planned UI to be clean, minimal, and mobile-friendly.
+
+State Management
+
+Implemented Redux Toolkit to manage product data locally.
+
+Ensured updates propagate across all screens without reload issues.
+
+Notifications
+
+Used Expo Notifications to alert users when the product limit is reached.
+
+Animations & UX
+
+Added animated banners and card fade-ins using React Native Animated API.
+
+FAB scales on press for feedback.
+
+Testing & Iteration
+
+Tested product addition, limit alerts, dark mode toggling, and scrolling.
+
+Refined UI spacing and animations for smooth UX.
+
+6. How to Run
+
+Clone the repository from GitHub.
+
+Install dependencies:
+
+npm install
+
+
+Start the Expo project:
+
+npx expo start
+
+
+Test on your device or simulator.
+
+✅ Deliverables
+
+Source code hosted on GitHub.
